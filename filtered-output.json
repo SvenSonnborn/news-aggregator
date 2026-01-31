@@ -1,0 +1,274 @@
+[
+  {
+    "id": 84,
+    "feed_id": "smashing_magazine",
+    "category": "frontend",
+    "title": "Practical Use Of AI Coding Tools For The Responsible Developer",
+    "link": "https://smashingmagazine.com/2026/01/practical-use-ai-coding-tools-responsible-developer/",
+    "content": "Over the last two years, my team at Work &amp; Co and I have been testing out and gradually integrating AI coding tools like Copilot, Cursor, Claude, and ChatGPT to help us ship web experiences that are used by the masses. Admittedly, after some initial skepticism and a few aha moments, various AI tools have found their way into my daily use. Over time, the list of applications where we found it made sense to let AI take over started to grow, so I decided to share some practical use cases for AI",
+    "creator": "hello@smashingmagazine.com (Stefan Kaltenegger)",
+    "published_date": "Fri, 30 Jan 2026 13:00:00 GMT",
+    "content_hash": "0759bae9c8ff822aec7a16c8c97cecf01d448e1ec4df61e095257a4ef094f3ba",
+    "fetched_at": "2026-01-30T17:22:12.737Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 15,
+    "matches": {
+      "ai": [
+        "ai",
+        "claude",
+        "cursor",
+        "chatgpt",
+        "copilot"
+      ],
+      "frontend": [],
+      "tools": [],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 20,
+    "feed_id": "hackernews",
+    "category": "general",
+    "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+    "link": "https://openai.com/index/retiring-gpt-4o-and-older-models/",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "published_date": "Thu, 29 Jan 2026 21:02:31 +0000",
+    "content_hash": "2969cc2dcd60fbb9ee95525dd163ceecba4e29034ffd6d05124b2bdac5012663",
+    "fetched_at": "2026-01-30T17:22:13.142Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 10,
+    "matches": {
+      "ai": [
+        "gpt",
+        "openai",
+        "chatgpt"
+      ],
+      "frontend": [],
+      "tools": [],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 646,
+    "feed_id": "arxiv_ml",
+    "category": "ai",
+    "title": "Optimizing Agentic Workflows using Meta-tools",
+    "link": "https://arxiv.org/abs/2601.22037",
+    "content": "arXiv:2601.22037v1 Announce Type: cross \nAbstract: Agentic AI enables LLM to dynamically reason, plan, and interact with tools to solve complex tasks. However, agentic workflows often require many iterative reasoning steps and tool invocations, leading to significant operational expense, end-to-end latency and failures due to hallucinations. This work introduces Agent Workflow Optimization (AWO), a framework that identifies and optimizes redundant tool execution patterns to improve the efficienc",
+    "creator": "Sami Abuzakuk, Anne-Marie Kermarrec, Rishi Sharma, Rasmus Moorits Veski, Martijn de Vos",
+    "published_date": "Fri, 30 Jan 2026 00:00:00 -0500",
+    "content_hash": "d421f3045367f46c5c1e291e9a7698e98f0b8d1a7f0dddd8a4500ed678e38cee",
+    "fetched_at": "2026-01-30T17:22:12.699Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 9,
+    "matches": {
+      "ai": [
+        "ai",
+        "llm",
+        "agent",
+        "reasoning"
+      ],
+      "frontend": [],
+      "tools": [
+        "framework",
+        "tool"
+      ],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 477,
+    "feed_id": "arxiv_ml",
+    "category": "ai",
+    "title": "Generative Design of Ship Propellers using Conditional Flow Matching",
+    "link": "https://arxiv.org/abs/2601.21637",
+    "content": "arXiv:2601.21637v1 Announce Type: new \nAbstract: In this paper, we explore the use of generative artificial intelligence (GenAI) for ship propeller design. While traditional forward machine learning models predict the performance of mechanical components based on given design parameters, GenAI models aim to generate designs that achieve specified performance targets. In particular, we employ conditional flow matching to establish a bidirectional mapping between design parameters and simulated no",
+    "creator": "Patrick Kruger, Rafael Diaz, Simon Hauschulz, Stefan Harries, Hanno Gottschalk",
+    "published_date": "Fri, 30 Jan 2026 00:00:00 -0500",
+    "content_hash": "6f781ad3c9bdc67dd21252be0154dbf3f49499a6f3220758d2f25364eb43b0e6",
+    "fetched_at": "2026-01-30T17:22:12.698Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 8,
+    "matches": {
+      "ai": [
+        "artificial intelligence",
+        "machine learning",
+        "genai",
+        "generative"
+      ],
+      "frontend": [],
+      "tools": [
+        "new"
+      ],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 278,
+    "feed_id": "arxiv_ai",
+    "category": "ai",
+    "title": "Diffusion Generative Recommendation with Continuous Tokens",
+    "link": "https://arxiv.org/abs/2504.12007",
+    "content": "arXiv:2504.12007v4 Announce Type: replace-cross \nAbstract: Recent advances in generative artificial intelligence, particularly large language models (LLMs), have opened new opportunities for enhancing recommender systems (RecSys). Most existing LLM-based RecSys approaches operate in a discrete space, using vector-quantized tokenizers to align with the inherent discrete nature of language models. However, these quantization methods often result in lossy tokenization and suboptimal learning, prima",
+    "creator": "Haohao Qu, Shanru Lin, Yujuan Ding, Yiqi Wang, Wenqi Fan",
+    "published_date": "Fri, 30 Jan 2026 00:00:00 -0500",
+    "content_hash": "50a408182bc226f0c1403af9e49e26c5ee64f2901cfad58039daa1f5fb3c080a",
+    "fetched_at": "2026-01-30T17:22:12.622Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 8,
+    "matches": {
+      "ai": [
+        "artificial intelligence",
+        "llm",
+        "generative",
+        "diffusion"
+      ],
+      "frontend": [],
+      "tools": [
+        "new"
+      ],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 1,
+    "feed_id": "hackernews",
+    "category": "general",
+    "title": "Show HN: Amla Sandbox – WASM bash shell sandbox for AI agents",
+    "link": "https://github.com/amlalabs/amla-sandbox",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "published_date": "Fri, 30 Jan 2026 14:34:32 +0000",
+    "content_hash": "302816a8bab586a6fc96e78ad5fc23c67f51f7ee241497d428033aa1357b720e",
+    "fetched_at": "2026-01-30T17:22:13.142Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 7,
+    "matches": {
+      "ai": [
+        "ai"
+      ],
+      "frontend": [],
+      "tools": [],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 15,
+    "feed_id": "hackernews",
+    "category": "general",
+    "title": "How AI Impacts Skill Formation",
+    "link": "https://arxiv.org/abs/2601.20245",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "published_date": "Fri, 30 Jan 2026 07:06:47 +0000",
+    "content_hash": "2a21991ffa92a5c1d162a5af7d6b87b6efe7e00777b7281b03b4368f79621967",
+    "fetched_at": "2026-01-30T17:22:13.142Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 7,
+    "matches": {
+      "ai": [
+        "ai"
+      ],
+      "frontend": [],
+      "tools": [],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 7,
+    "feed_id": "hackernews",
+    "category": "general",
+    "title": "How AI assistance impacts the formation of coding skills",
+    "link": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "published_date": "Fri, 30 Jan 2026 05:41:23 +0000",
+    "content_hash": "3b709a903df156bc37609fc0217da7aa4e404c3da9de57dcab653d2b5ee6bdb4",
+    "fetched_at": "2026-01-30T17:22:13.142Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 7,
+    "matches": {
+      "ai": [
+        "ai"
+      ],
+      "frontend": [],
+      "tools": [],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 566,
+    "feed_id": "arxiv_ml",
+    "category": "ai",
+    "title": "Spatial Heterogeneity in Climate Risk and Human Flourishing: An Exploration with Generative AI",
+    "link": "https://arxiv.org/abs/2601.20880",
+    "content": "arXiv:2601.20880v1 Announce Type: cross \nAbstract: Recent advances in Generative Artificial Intelligence (AI), particularly Large Language Models (LLMs), enable scalable extraction of spatial information from unstructured text and offer new methodological opportunities for studying climate geography. This study develops a spatial framework to examine how cumulative climate risk relates to multidimensional human flourishing across U.S. counties. High-resolution climate hazard indicators are integ",
+    "creator": "Stefano Maria Iacus, Haodong Qi, Devika Jain",
+    "published_date": "Fri, 30 Jan 2026 00:00:00 -0500",
+    "content_hash": "d07f34f3ed6ba2fad5c5aab81706d1619b91e18771bd7e139cf4a94846fefdd1",
+    "fetched_at": "2026-01-30T17:22:12.698Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 7,
+    "matches": {
+      "ai": [
+        "ai",
+        "artificial intelligence",
+        "generative"
+      ],
+      "frontend": [],
+      "tools": [
+        "framework",
+        "new"
+      ],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  },
+  {
+    "id": 546,
+    "feed_id": "arxiv_ml",
+    "category": "ai",
+    "title": "Holographic generative flows with AdS/CFT",
+    "link": "https://arxiv.org/abs/2601.22033",
+    "content": "arXiv:2601.22033v1 Announce Type: new \nAbstract: We present a framework for generative machine learning that leverages the holographic principle of quantum gravity, or to be more precise its manifestation as the anti-de Sitter/conformal field theory (AdS/CFT) correspondence, with techniques for deep learning and transport theory. Our proposal is to represent the flow of data from a base distribution to some learned distribution using the bulk-to-boundary mapping of scalar fields in AdS. In the l",
+    "creator": "Ehsan Mirafzali, Sanjit Shashi, Sanya Murdeshwar, Edgar Shaghoulian, Daniele Venturi, Razvan Marinescu",
+    "published_date": "Fri, 30 Jan 2026 00:00:00 -0500",
+    "content_hash": "9366e6ab6623027429cb08f8dee6c1e4989e52cf33c66855ebef7197efc7c86e",
+    "fetched_at": "2026-01-30T17:22:12.698Z",
+    "created_at": "2026-01-30 17:22:15",
+    "score": 7,
+    "matches": {
+      "ai": [
+        "machine learning",
+        "deep learning",
+        "generative"
+      ],
+      "frontend": [],
+      "tools": [
+        "framework",
+        "new"
+      ],
+      "excluded": []
+    },
+    "filterReason": "scored",
+    "primaryCategory": "ai"
+  }
+]

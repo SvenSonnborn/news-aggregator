@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Practical Use Of AI Coding Tools For The Responsible Developer",
+    "score": 10,
+    "reason": "High relevance to interests",
+    "category": "ai",
+    "link": "https://smashingmagazine.com/2026/01/practical-use-ai-coding-tools-responsible-developer/",
+    "source": "smashing_magazine"
+  },
+  {
+    "title": "Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT",
+    "score": 8,
+    "reason": "High relevance to interests",
+    "category": "ai",
+    "link": "https://openai.com/index/retiring-gpt-4o-and-older-models/",
+    "source": "hackernews"
+  },
+  {
+    "title": "Show HN: Amla Sandbox – WASM bash shell sandbox for AI agents",
+    "score": 7,
+    "reason": "Moderately relevant",
+    "category": "ai",
+    "link": "https://github.com/amlalabs/amla-sandbox",
+    "source": "hackernews"
+  },
+  {
+    "title": "How AI Impacts Skill Formation",
+    "score": 7,
+    "reason": "Moderately relevant",
+    "category": "ai",
+    "link": "https://arxiv.org/abs/2601.20245",
+    "source": "hackernews"
+  },
+  {
+    "title": "AI Annotation Orchestration: Evaluating LLM verifiers to Improve the Quality of LLM Annotations in Learning Analytics",
+    "score": 9,
+    "reason": "High relevance to interests",
+    "category": "ai",
+    "link": "https://arxiv.org/abs/2511.09785",
+    "source": "arxiv_ai"
+  },
+  {
+    "title": "Mind the Gap: The Divergence Between Human and LLM-Generated Tasks",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "ai",
+    "link": "https://arxiv.org/abs/2508.00282",
+    "source": "arxiv_ai"
+  },
+  {
+    "title": "Evaluating Large Language Models for Abstract Evaluation Tasks: An Empirical Study",
+    "score": 7,
+    "reason": "Moderately relevant",
+    "category": "ai",
+    "link": "https://arxiv.org/abs/2601.19925",
+    "source": "arxiv_ai"
+  },
+  {
+    "title": "Two Minutes Hate #1 - The awakening of the EU",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "ai",
+    "link": "https://dev.to/miccy/two-minutes-hate-1-the-awakening-of-the-eu-332a",
+    "source": "devto"
+  },
+  {
+    "title": "How AI assistance impacts the formation of coding skills",
+    "score": 7,
+    "reason": "Moderately relevant",
+    "category": "ai",
+    "link": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+    "source": "hackernews"
+  },
+  {
+    "title": "Vike - thoughts?",
+    "score": 9,
+    "reason": "High relevance to interests",
+    "category": "frontend",
+    "link": "https://www.reddit.com/r/webdev/comments/1qra1f3/vike_thoughts/",
+    "source": "reddit_webdev"
+  },
+  {
+    "title": "What’s !important #4: Videos & View Transitions, Named Media Queries, How Browsers Work, and More",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "frontend",
+    "link": "https://css-tricks.com/whats-important-4/",
+    "source": "css_tricks"
+  },
+  {
+    "title": "Considering Django + HTMX for SEO-focused projects... coming from a Django/React background, any tips?",
+    "score": 7,
+    "reason": "Moderately relevant",
+    "category": "frontend",
+    "link": "https://www.reddit.com/r/webdev/comments/1qr7rr5/considering_django_htmx_for_seofocused_projects/",
+    "source": "reddit_webdev"
+  },
+  {
+    "title": "Detecting Dementia Using Lexical Analysis: Terry Pratchett's Discworld",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "general",
+    "link": "https://www.mdpi.com/2076-3425/16/1/94",
+    "source": "hackernews"
+  },
+  {
+    "title": "Lemonade Autonomous Car Insurance (With Tesla FSD Discount)",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "general",
+    "link": "https://www.lemonade.com/car/explained/self-driving-car-insurance/",
+    "source": "hackernews"
+  },
+  {
+    "title": "Buttered Crumpet, a custom typeface for Wallace and Gromit",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "general",
+    "link": "https://jamieclarketype.com/case-study/wallace-and-gromit-font/",
+    "source": "hackernews"
+  },
+  {
+    "title": "HumanConsumption.Live – Real-Time Global Animal Consumption Stats",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "general",
+    "link": "https://www.humanconsumption.live/",
+    "source": "hackernews"
+  },
+  {
+    "title": "Richard Feynman Side Hustles",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "general",
+    "link": "https://twitter.com/carl_feynman/status/2016979540099420428",
+    "source": "hackernews"
+  },
+  {
+    "title": "Running my nextJs app locally triggers a weird amount of requests to the deployed version on Vercel",
+    "score": 6,
+    "reason": "Moderately relevant",
+    "category": "frontend",
+    "link": "https://www.reddit.com/r/webdev/comments/1qr4vzh/running_my_nextjs_app_locally_triggers_a_weird/",
+    "source": "reddit_webdev"
+  }
+]

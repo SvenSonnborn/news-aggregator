@@ -1,0 +1,230 @@
+{
+  "feeds": {
+    "_comment_general": "=== GENERAL TECH NEWS ===",
+    "hackernews": {
+      "url": "https://news.ycombinator.com/rss",
+      "category": "general"
+    },
+    "reddit_programming": {
+      "url": "https://www.reddit.com/r/programming/.rss",
+      "category": "general"
+    },
+    "reddit_webdev": {
+      "url": "https://www.reddit.com/r/webdev/.rss",
+      "category": "frontend"
+    },
+    "reddit_javascript": {
+      "url": "https://www.reddit.com/r/javascript.rss",
+      "category": "frontend"
+    },
+    "reddit_reactjs": {
+      "url": "https://www.reddit.com/r/reactjs.rss",
+      "category": "frontend"
+    },
+    "lobsters": {
+      "url": "https://lobsters.co/rss",
+      "category": "general"
+    },
+    "devto": {
+      "url": "https://dev.to/feed",
+      "category": "general"
+    },
+    "echo_js": {
+      "url": "https://www.echojs.com/rss",
+      "category": "frontend"
+    },
+    "web_platform_news": {
+      "url": "https://webplatform.news/feed.xml",
+      "category": "frontend"
+    },
+
+    "_comment_frontend": "=== FRONTEND BLOGS ===",
+    "smashing_magazine": {
+      "url": "https://www.smashingmagazine.com/feed/",
+      "category": "frontend"
+    },
+    "css_tricks": {
+      "url": "https://css-tricks.com/feed/",
+      "category": "frontend"
+    },
+    "alistapart": {
+      "url": "https://alistapart.com/main/feed/",
+      "category": "frontend"
+    },
+    "codrops": {
+      "url": "https://tympanus.net/codrops/feed/",
+      "category": "frontend"
+    },
+    "frontend_masters": {
+      "url": "https://frontendmasters.com/blog/feed/",
+      "category": "frontend"
+    },
+    "josh_comeau": {
+      "url": "https://joshwcomeau.com/rss.xml",
+      "category": "frontend"
+    },
+    "kent_dodds": {
+      "url": "https://kentcdodds.com/blog/rss.xml",
+      "category": "frontend"
+    },
+
+    "_comment_ai": "=== AI / ML NEWS ===",
+    "openai_blog": {
+      "url": "https://openai.com/blog/rss",
+      "category": "ai"
+    },
+    "deepmind_blog": {
+      "url": "https://deepmind.google/blog/rss.xml",
+      "category": "ai"
+    },
+    "google_ai_blog": {
+      "url": "https://blog.research.google/feeds/posts/default",
+      "category": "ai"
+    },
+    "microsoft_ai_blog": {
+      "url": "https://blogs.microsoft.com/ai/feed/",
+      "category": "ai"
+    },
+    "anthropic_news": {
+      "url": "https://www.anthropic.com/news/rss.xml",
+      "category": "ai"
+    },
+    "arxiv_ai": {
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "category": "ai"
+    },
+    "arxiv_ml": {
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "category": "ai"
+    },
+    "synced_review": {
+      "url": "https://syncedreview.com/feed/",
+      "category": "ai"
+    },
+    "venturebeat_ai": {
+      "url": "https://venturebeat.com/category/ai/feed/",
+      "category": "ai"
+    },
+
+    "_comment_newsletters": "=== NEWSLETTERS ===",
+    "frontend_focus": {
+      "url": "https://frontendfoc.us/rss",
+      "category": "frontend"
+    },
+    "javascript_weekly": {
+      "url": "https://javascriptweekly.com/rss",
+      "category": "frontend"
+    },
+
+    "_comment_frameworks": "=== FRAMEWORKS & LIBRARIES ===",
+    "react_blog": {
+      "url": "https://react.dev/rss.xml",
+      "category": "frontend"
+    },
+    "angular_blog": {
+      "url": "https://blog.angular.io/feed",
+      "category": "frontend"
+    },
+    "svelte_blog": {
+      "url": "https://svelte.dev/blog/rss.xml",
+      "category": "frontend"
+    },
+    "vuejs_news": {
+      "url": "https://news.vuejs.org/feed.xml",
+      "category": "frontend"
+    },
+    "tailwind_blog": {
+      "url": "https://tailwindcss.com/feeds/feed.xml",
+      "category": "frontend"
+    },
+    "nodejs_blog": {
+      "url": "https://nodejs.org/en/feed/blog.xml",
+      "category": "frontend"
+    },
+
+    "_comment_companies": "=== COMPANY BLOGS ===",
+    "github_blog": {
+      "url": "https://github.blog/feed/",
+      "category": "general"
+    },
+    "github_engineering": {
+      "url": "https://github.blog/engineering.atom",
+      "category": "general"
+    },
+    "vercel_blog": {
+      "url": "https://vercel.com/blog/feed",
+      "category": "frontend"
+    },
+    "netlify_blog": {
+      "url": "https://www.netlify.com/blog/feed.xml",
+      "category": "frontend"
+    },
+    "cloudflare_blog": {
+      "url": "https://blog.cloudflare.com/rss/",
+      "category": "general"
+    },
+
+    "_comment_browsers": "=== BROWSER NEWS ===",
+    "chrome_blog": {
+      "url": "https://blog.google/products/chrome/rss/",
+      "category": "frontend"
+    },
+    "mozilla_hacks": {
+      "url": "https://hacks.mozilla.org/feed/",
+      "category": "frontend"
+    },
+    "webkit_blog": {
+      "url": "https://webkit.org/feed/",
+      "category": "frontend"
+    },
+
+    "_comment_stackoverflow": "=== STACK OVERFLOW ===",
+    "stackoverflow_blog": {
+      "url": "https://stackoverflow.blog/feed/",
+      "category": "general"
+    },
+    "infoq_javascript": {
+      "url": "https://feed.infoq.com/javascript/",
+      "category": "frontend"
+    },
+    "ieee_spectrum": {
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "category": "general"
+    }
+  },
+  "filters": {
+    "keywords": {
+      "ai": [
+        "ai", "artificial intelligence", "machine learning", "llm", "gpt", "claude", "gemini", "cursor",
+        "neural", "transformer", "deep learning", "genai", "generative", "openai", "anthropic", "deepmind",
+        "chatgpt", "copilot", "agent", "reasoning", "embedding", "rag", "prompt", "fine-tuning", "diffusion",
+        "o1", "o3", "gpt-4", "gpt-5", "multimodal", "vision model", "langchain", "langgraph"
+      ],
+      "frontend": [
+        "react", "angular", "css", "javascript", "typescript", "frontend", "webdev", "html", 
+        "tailwind", "nextjs", "svelte", "astro", "react native", "ionic", "vite", "webpack",
+        "shadcn", "radix", "remix", "solid", "qwik", "htmx", "turbo", "stimulus",
+        "expo", "capacitor", "electron", "tauri", "bun", "deno", "pnpm", "turborepo"
+      ],
+      "tools": [
+        "framework", "library", "tool", "release", "launched", "announcing", "new", "v1.0", "v2.0", 
+        "beta", "alpha", "open source", "oss", "github", "productivity", "dx", "developer experience"
+      ]
+    },
+    "exclude": ["crypto", "nft", "blockchain", "web3", "bitcoin", "ethereum", "defi", "metaverse", "solana"],
+    "max_age_hours": 30
+  },
+  "telegram": {
+    "enabled": false,
+    "channel": "telegram",
+    "target": "YOUR_TELEGRAM_ID"
+  },
+  "output": {
+    "items_per_category": {
+      "ai": 20,
+      "frontend": 10,
+      "general": 5
+    },
+    "total_max": 35
+  }
+}

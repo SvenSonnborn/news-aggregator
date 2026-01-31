@@ -1,0 +1,22 @@
+{
+  "name": "news-aggregator",
+  "version": "1.0.0",
+  "description": "Automated news aggregation system for AI, frontend, and tech news",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node src/fetch-feeds.js",
+    "daily": "node src/main.js",
+    "stats": "node src/quick-stats.js",
+    "test-telegram": "node src/test-telegram.js",
+    "test-filter": "node src/test-filter.js"
+  },
+  "dependencies": {
+    "rss-parser": "^3.13.0",
+    "better-sqlite3": "^11.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "author": "",
+  "license": "MIT"
+}

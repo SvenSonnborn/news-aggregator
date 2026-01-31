@@ -1,0 +1,205 @@
+{
+  "feeds": {
+    "hackernews": {
+      "url": "https://news.ycombinator.com/rss",
+      "category": "general"
+    },
+    "reddit_programming": {
+      "url": "https://www.reddit.com/r/programming/.rss",
+      "category": "general"
+    },
+    "reddit_webdev": {
+      "url": "https://www.reddit.com/r/webdev/.rss",
+      "category": "frontend"
+    },
+    "lobsters": {
+      "url": "https://lobsters.co/rss",
+      "category": "general"
+    },
+    "devto": {
+      "url": "https://dev.to/feed",
+      "category": "general"
+    },
+    "smashing_magazine": {
+      "url": "https://www.smashingmagazine.com/feed/",
+      "category": "frontend"
+    },
+    "css_tricks": {
+      "url": "https://css-tricks.com/feed/",
+      "category": "frontend"
+    },
+    "alistapart": {
+      "url": "https://alistapart.com/main/feed/",
+      "category": "frontend"
+    },
+    "openai_blog": {
+      "url": "https://openai.com/blog/rss",
+      "category": "ai"
+    },
+    "deepmind_blog": {
+      "url": "https://deepmind.google/blog/rss.xml",
+      "category": "ai"
+    },
+    "google_ai_blog": {
+      "url": "https://blog.research.google/feeds/posts/default",
+      "category": "ai"
+    },
+    "microsoft_ai_blog": {
+      "url": "https://blogs.microsoft.com/ai/feed/",
+      "category": "ai"
+    },
+    "arxiv_ai": {
+      "url": "https://export.arxiv.org/rss/cs.AI",
+      "category": "ai"
+    },
+    "arxiv_ml": {
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "category": "ai"
+    },
+    "synced_review": {
+      "url": "https://syncedreview.com/feed/",
+      "category": "ai"
+    },
+    "venturebeat_ai": {
+      "url": "https://venturebeat.com/category/ai/feed/",
+      "category": "ai"
+    },
+    "frontend_focus": {
+      "url": "https://frontendfoc.us/rss",
+      "category": "frontend"
+    },
+    "javascript_weekly": {
+      "url": "https://javascriptweekly.com/rss",
+      "category": "frontend"
+    },
+    "css_weekly": {
+      "url": "https://css-weekly.com/rss",
+      "category": "frontend"
+    },
+    "webdev_blog": {
+      "url": "https://web.dev/feeds/blog.xml",
+      "category": "frontend"
+    },
+    "react_blog": {
+      "url": "https://react.dev/rss.xml",
+      "category": "frontend"
+    },
+    "vuejs_news": {
+      "url": "https://news.vuejs.org/feed.xml",
+      "category": "frontend"
+    },
+    "infoq": {
+      "url": "https://feed.infoq.com/",
+      "category": "general"
+    },
+    "stackoverflow_blog": {
+      "url": "https://stackoverflow.blog/feed/",
+      "category": "general"
+    },
+    "dzone": {
+      "url": "https://dzone.com/feed",
+      "category": "general"
+    },
+    "ieee_spectrum": {
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "category": "general"
+    }
+  },
+  "filters": {
+    "keywords": {
+      "ai": [
+        "ai",
+        "artificial intelligence",
+        "machine learning",
+        "llm",
+        "gpt",
+        "claude",
+        "gemini",
+        "cursor",
+        "neural",
+        "transformer",
+        "deep learning",
+        "genai",
+        "generative",
+        "openai",
+        "anthropic",
+        "deepmind",
+        "chatgpt",
+        "copilot",
+        "agent",
+        "reasoning",
+        "embedding",
+        "rag",
+        "prompt",
+        "fine-tuning",
+        "diffusion"
+      ],
+      "frontend": [
+        "typescript",
+        "react native",
+        "astro",
+        "ionic",
+        "react",
+        "angular",
+        "nextjs",
+        "css",
+        "javascript",
+        "frontend",
+        "webdev",
+        "html",
+        "tailwind",
+        "svelte",
+        "vite",
+        "webpack",
+        "shadcn",
+        "radix",
+        "remix",
+        "solid",
+        "qwik",
+        "htmx",
+        "expo",
+        "capacitor"
+      ],
+      "tools": [
+        "framework",
+        "library",
+        "tool",
+        "release",
+        "launched",
+        "announcing",
+        "new",
+        "v1.0",
+        "v2.0",
+        "beta",
+        "alpha",
+        "open source",
+        "oss",
+        "github"
+      ]
+    },
+    "exclude": [
+      "crypto",
+      "nft",
+      "blockchain",
+      "web3",
+      "bitcoin",
+      "ethereum",
+      "defi",
+      "metaverse"
+    ],
+    "max_age_hours": 30
+  },
+  "telegram": {
+    "enabled": false,
+    "channel": "telegram",
+    "target": "YOUR_TELEGRAM_ID"
+  },
+  "output": {
+    "items_per_category": {
+      "ai": 20,
+      "frontend": 10,
+      "general": 5
+    },
+    "total_max": 35
+  }
+}

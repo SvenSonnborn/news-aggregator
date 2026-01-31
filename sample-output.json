@@ -1,0 +1,57 @@
+[
+  {
+    "feedId": "hackernews",
+    "category": "general",
+    "title": "Show HN: Amla Sandbox – WASM bash shell sandbox for AI agents",
+    "link": "https://github.com/amlalabs/amla-sandbox",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "publishedDate": "Fri, 30 Jan 2026 14:34:32 +0000",
+    "contentHash": "302816a8bab586a6fc96e78ad5fc23c67f51f7ee241497d428033aa1357b720e",
+    "fetchedAt": "2026-01-30T17:17:32.713Z"
+  },
+  {
+    "feedId": "hackernews",
+    "category": "general",
+    "title": "Buttered Crumpet, a custom typeface for Wallace and Gromit",
+    "link": "https://jamieclarketype.com/case-study/wallace-and-gromit-font/",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "publishedDate": "Fri, 30 Jan 2026 15:19:28 +0000",
+    "contentHash": "c6a41480ac9be15f44e832522e158f8ec33a17ecc883d64cc6d6fc67b1280ad9",
+    "fetchedAt": "2026-01-30T17:17:32.713Z"
+  },
+  {
+    "feedId": "hackernews",
+    "category": "general",
+    "title": "Moltbook",
+    "link": "https://www.moltbook.com/",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "publishedDate": "Fri, 30 Jan 2026 03:55:34 +0000",
+    "contentHash": "30fc25211f4fd1408454937d8c51cc021a84f786993200514cf985b356f06d8d",
+    "fetchedAt": "2026-01-30T17:17:32.713Z"
+  },
+  {
+    "feedId": "hackernews",
+    "category": "general",
+    "title": "Wisconsin communities signed secrecy deals for billion-dollar data centers",
+    "link": "https://www.wpr.org/news/4-wisconsin-communities-signed-secrecy-deals-billion-dollar-data-centers",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "publishedDate": "Fri, 30 Jan 2026 13:23:53 +0000",
+    "contentHash": "9a3cc584d74ceee662d9871346d63b86d2ff7732781303a47cf99ba3c7eda56c",
+    "fetchedAt": "2026-01-30T17:17:32.713Z"
+  },
+  {
+    "feedId": "hackernews",
+    "category": "general",
+    "title": "OpenClaw – Moltbot Renamed Again",
+    "link": "https://openclaw.ai/blog/introducing-openclaw",
+    "content": "Comments",
+    "creator": "Hacker News",
+    "publishedDate": "Fri, 30 Jan 2026 05:14:48 +0000",
+    "contentHash": "e191afc01727d37929aab4fd7291e6025f8b60ade2e0375139f30ec43aab7cac",
+    "fetchedAt": "2026-01-30T17:17:32.713Z"
+  }
+]
